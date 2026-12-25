@@ -1,7 +1,7 @@
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
-    const tgUrl = "https://telegram.org" + env.BOT_TOKEN + "/";
+    const tgUrl = "https://telegram.org/bot" + env.BOT_TOKEN + "/";
     const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Access-Control-Allow-Headers": "Content-Type" };
     if (req.method === "OPTIONS") return new Response(null, { headers: cors });
 
