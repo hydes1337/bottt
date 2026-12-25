@@ -1,5 +1,12 @@
 {
   "name": "bottt",
   "main": "worker.js",
-  "compatibility_date": "2026-12-01"
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "private-tg-db",
+      "database_id": "bcbbeebc-fb69-45b6-9921-ebfdff32908a"
+    }
+  ]
 }
