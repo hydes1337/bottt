@@ -31,7 +31,7 @@ export default {
       await env.DB.prepare("DELETE FROM auth_codes WHERE phone=?").bind(p).run();
       const user = await env.DB.prepare("SELECT * FROM users WHERE phone=?").bind(p).first();
       const gifts = await env.DB.prepare("SELECT * FROM gifts WHERE owner_tg_id=? ORDER BY id DESC").bind(user.tg_id).all();
-      return Response.json({ ok: true, user, gifts: gifts.results || [] }, { headers: cors });
+      return Response.json({ ok: true, tgId: user.tg_id, user, gifts: gifts.results || [] }, { headers: cors });
     }
 
     if (u.pathname === "/api/state" && req.method === "POST") {
